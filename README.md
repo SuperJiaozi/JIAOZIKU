@@ -1,7 +1,7 @@
 # 知序（Zhixu）
 
 **知序为 Coding Agent 提供跨会话记忆与任务编排，支持 Codex 和 OpenCode。**
->claude没顺手改是因为目前在家里用codex比较多，在公司用opencode，后期顺手加上claude，或者说使用者稍微写一段prompt就能适配
+>claude没顺手改是因为目前在家里用codex比较多，在工位用opencode，后期顺手加上claude，或者说使用者稍微写一段prompt就能适配
 
 知序用于个人开发。系统要能跑、行为可解释、边界清楚、结果可验证。
 
